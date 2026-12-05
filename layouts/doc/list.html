@@ -1,35 +1,27 @@
 {{ define "doc" }}
-<div class="row justify-content-center">
-    <div class="col-lg-10 col-xl-9">
+<div class="readable">
+    <div class="page-head">
+        <span class="icon-tile large"><i>menu_book</i></span>
+        <h1 class="title-xl">{{ .Title }}</h1>
+        {{ with .Content }}<div>{{ . }}</div>{{ else }}<p>Guides, fixes and references for LiteGapps.</p>{{ end }}
+    </div>
 
-        <div class="text-center mb-4 mb-md-5">
-            <div class="md3-icon-container mx-auto mb-3">
-                <i class="bi bi-book"></i>
-            </div>
-            <h1 class="display-5 fw-bold" style="color: var(--md-sys-color-primary);">{{ .Title }}</h1>
-            {{ with .Content }}<div class="fs-5 opacity-75 mt-2">{{ . }}</div>{{ else }}<p class="opacity-75 mt-2 mb-0">Guides, fixes and references for LiteGapps.</p>{{ end }}
-        </div>
-
-        <div class="row g-3">
-            {{ range .Pages }}
-            <div class="col-md-6 d-flex">
-                <a href="{{ .RelPermalink }}" class="list-tile flex-fill">
-                    <span class="list-tile-body">
-                        <span class="list-tile-title">{{ .LinkTitle }}</span>
-                        <span class="list-tile-desc">
-                            {{- if .Params.Excerpt -}}
-                                {{ .Params.Excerpt | plainify | truncate 100 }}
-                            {{- else -}}
-                                {{ .Summary | plainify | truncate 100 }}
-                            {{- end -}}
-                        </span>
-                    </span>
-                    <i class="bi bi-chevron-right list-tile-arrow" aria-hidden="true"></i>
-                </a>
-            </div>
-            {{ end }}
-        </div>
-
+    <div class="list-tiles two">
+        {{ range .Pages }}
+        <a href="{{ .RelPermalink }}" class="list-tile">
+            <span class="list-tile-body">
+                <span class="list-tile-title">{{ .LinkTitle }}</span>
+                <span class="list-tile-desc">
+                    {{- if .Params.Excerpt -}}
+                        {{ .Params.Excerpt | plainify | truncate 100 }}
+                    {{- else -}}
+                        {{ .Summary | plainify | truncate 100 }}
+                    {{- end -}}
+                </span>
+            </span>
+            <i>chevron_right</i>
+        </a>
+        {{ end }}
     </div>
 </div>
 {{ end }}

@@ -4,114 +4,98 @@ title : Packages Documentation
 language : en
 url : /doc/packages
 nocard: true
+Excerpt: "What each package in LiteGapps does: GMS Core, Play Store, Google Framework, setup and sync components."
 ---
 
 
 
-<style>
-    .packages-nav-inner {
-        position: sticky;
-        top: 6rem;
-        max-height: calc(100vh - 7rem);
-        overflow-y: auto;
-        padding: 1rem 0.5rem;
-        border: 1px solid var(--md-sys-color-outline-variant);
-        border-radius: var(--md-sys-shape-corner-large);
-        background-color: var(--md-sys-color-surface-container-low);
-    }
-    .packages-nav-inner h5 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.7; text-align: left; }
-    .packages-nav-inner .nav-link { padding: 0.35rem 1rem; font-size: 0.9rem; }
-</style>
+
 
 <div>
-    <div class="row g-4">
-        <nav id="packages-nav" class="col-md-4 col-lg-3 d-none d-md-block" aria-label="Packages">
+    <div class="pkg-layout">
+        <div id="packages-nav" class="pkg-nav m l" role="navigation" aria-label="Packages">
             <div class="packages-nav-inner">
-                <h5 class="px-3">Core</h5>
-                <ul class="nav flex-column">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#common">Common</a>
+                <h5>Core</h5>
+                <ul class="pkg-links">
+                    <li>
+                        <a href="#common">Common</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#gms-core">GMS Core</a>
+                    <li>
+                        <a href="#gms-core">GMS Core</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#play-store">Google Play Store</a>
+                    <li>
+                        <a href="#play-store">Google Play Store</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#google-framework">Google Framework</a>
+                    <li>
+                        <a href="#google-framework">Google Framework</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#carrier-services">Carrier Services</a>
+                    <li>
+                        <a href="#carrier-services">Carrier Services</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#carrier-setup">Carrier Setup</a>
+                    <li>
+                        <a href="#carrier-setup">Carrier Setup</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#config-updater">Config Updater</a>
+                    <li>
+                        <a href="#config-updater">Config Updater</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#calendar-sync">Google Calendar Sync</a>
+                    <li>
+                        <a href="#calendar-sync">Google Calendar Sync</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contacts-sync">Google Contacts Sync</a>
+                    <li>
+                        <a href="#contacts-sync">Google Contacts Sync</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#google-feedback">Google Feedback</a>
+                    <li>
+                        <a href="#google-feedback">Google Feedback</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#one-time-initializer">One Time Initializer</a>
+                    <li>
+                        <a href="#one-time-initializer">One Time Initializer</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#partner-setup">Google Partner Setup</a>
+                    <li>
+                        <a href="#partner-setup">Google Partner Setup</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#google-restore">Google Restore</a>
+                    <li>
+                        <a href="#google-restore">Google Restore</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#pixel-setup">Google Pixel Setup</a>
+                    <li>
+                        <a href="#pixel-setup">Google Pixel Setup</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#setup-wizard">Setup Wizard</a>
+                    <li>
+                        <a href="#setup-wizard">Setup Wizard</a>
                     </li>
                 </ul>
-                <h5 class="px-3 mt-4">Gapps</h5>
-                <ul class="nav flex-column mb-2">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#flipendo">Flipendo</a>
+                <h5>Gapps</h5>
+                <ul class="pkg-links">
+                    <li>
+                        <a href="#flipendo">Flipendo</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#arcore">ARCore</a>
+                    <li>
+                        <a href="#arcore">ARCore</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#device-policy">Device Policy</a>
+                    <li>
+                        <a href="#device-policy">Device Policy</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#settings-intelligence">Settings Intelligence</a>
+                    <li>
+                        <a href="#settings-intelligence">Settings Intelligence</a>
                     </li>
                 </ul>
             </div>
-        </nav>
+        </div>
 
-        <div class="col-md-8 col-lg-9">
+        <div class="pkg-content">
 
             <h2 id="core">Core</h2>
             <hr>
 
-            <div id="common" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Common (Main components)</h3>
-                </div>
-                <div class="card-body">
+            <article id="common" class="border pkg-card">
+                <h3 class="pkg-card-title">Common (Main components)</h3>
+                <div class="prose">
                     <p>set google apps permissions</p>
                 </div>
-            </div>
+            </article>
 
-            <div id="gms-core" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Gms Core (Google Play Services) (Main Components)</h3>
-                </div>
-                <div class="card-body">
+            <article id="gms-core" class="border pkg-card">
+                <h3 class="pkg-card-title">Gms Core (Google Play Services) (Main Components)</h3>
+                <div class="prose">
                     <p>GMS Core, or Google Mobile Services Core, is a collection of libraries and services developed by Google that forms the foundation for many apps and functionalities on Android devices. Though it works behind the scenes, GMS Core plays a crucial role in the overall Android experience.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -128,13 +112,11 @@ nocard: true
                         <li><strong>Consistent Android Ecosystem:</strong> Helps create a more consistent Android ecosystem by ensuring compatibility across different devices.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="play-store" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google Play Store (vending) (Main Components)</h3>
-                </div>
-                <div class="card-body">
+            <article id="play-store" class="border pkg-card">
+                <h3 class="pkg-card-title">Google Play Store (vending) (Main Components)</h3>
+                <div class="prose">
                     <p>The Google Play Store, often referred to as the Play Store, is the official digital distribution platform for applications, games, and other digital content developed by Google for Android devices. The Play Store serves as the primary app store where users can browse, download, and update apps and games.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -155,13 +137,11 @@ nocard: true
                         <li><strong>Entertainment:</strong> Provides access to a variety of digital content.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
             
-            <div id="google-framework" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google Framework Services (Main Components components)</h3>
-                </div>
-                <div class="card-body">
+            <article id="google-framework" class="border pkg-card">
+                <h3 class="pkg-card-title">Google Framework Services (Main Components components)</h3>
+                <div class="prose">
                     <p>Google Services Framework, often shortened to GSF, is a crucial system component on Android devices that acts as a bridge between Android applications and Google services. GSF works behind the scenes to ensure apps can seamlessly access and utilize various Google services.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -180,13 +160,11 @@ nocard: true
                         <li><strong>App Development:</strong> Makes it easier for developers to integrate Google services.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="carrier-services" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Carrier services</h3>
-                </div>
-                <div class="card-body">
+            <article id="carrier-services" class="border pkg-card">
+                <h3 class="pkg-card-title">Carrier services</h3>
+                <div class="prose">
                     <p>Carrier Services is an Android app developed by Google. Its main function is to support RCS (Rich Communication Services) in the Google Messages app.</p>
                     <p><strong>Here are some of the functions of Carrier Services:</strong></p>
                     <ul>
@@ -200,13 +178,11 @@ nocard: true
                         <li>The availability of RCS features depends on the mobile carrier and device.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="carrier-setup" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Carrier Setup</h3>
-                </div>
-                <div class="card-body">
+            <article id="carrier-setup" class="border pkg-card">
+                <h3 class="pkg-card-title">Carrier Setup</h3>
+                <div class="prose">
                     <p>Carrier Setup on Android devices functions to configure mobile network operator settings so your device can properly connect to their network. This app is usually installed automatically on Android devices and works behind the scenes.</p>
                     <h4>Uses of Carrier Setup</h4>
                     <ul>
@@ -220,13 +196,11 @@ nocard: true
                     <h4>Importance of Carrier Setup</h4>
                     <p>Carrier Setup is crucial to ensure that your Android device can connect to the mobile operator's network correctly and access all available services.</p>
                 </div>
-            </div>
+            </article>
 
-            <div id="config-updater" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Config Updater</h3>
-                </div>
-                <div class="card-body">
+            <article id="config-updater" class="border pkg-card">
+                <h3 class="pkg-card-title">Config Updater</h3>
+                <div class="prose">
                     <p>ConfigUpdater on Android devices functions to automatically update device certificates. This app works behind the scenes and ensures your device certificates are always up-to-date.</p>
                     <h4>Uses of ConfigUpdater</h4>
                     <ul>
@@ -240,13 +214,11 @@ nocard: true
                     <h4>Importance of ConfigUpdater</h4>
                     <p>ConfigUpdater plays a vital role in maintaining the security and privacy of your Android device by keeping certificates up-to-date.</p>
                 </div>
-            </div>
+            </article>
             
-            <div id="calendar-sync" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google Calendar Sync Adapter</h3>
-                </div>
-                <div class="card-body">
+            <article id="calendar-sync" class="border pkg-card">
+                <h3 class="pkg-card-title">Google Calendar Sync Adapter</h3>
+                <div class="prose">
                     <p>GoogleCalendarSyncAdapter on Android devices functions to synchronize calendar data between your device and your Google account. This app works behind the scenes, ensuring that events, reminders, and other calendar information are always up-to-date across all your devices.</p>
                     <h4>Uses of GoogleCalendarSyncAdapter</h4>
                     <ul>
@@ -259,13 +231,11 @@ nocard: true
                     <h4>How GoogleCalendarSyncAdapter Works</h4>
                     <p>It runs in the background and periodically checks for changes in your device calendar and Google account to sync the data.</p>
                 </div>
-            </div>
+            </article>
             
-            <div id="contacts-sync" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google Contacts Sync Adapter</h3>
-                </div>
-                <div class="card-body">
+            <article id="contacts-sync" class="border pkg-card">
+                <h3 class="pkg-card-title">Google Contacts Sync Adapter</h3>
+                <div class="prose">
                     <p>GoogleContactsSyncAdapter on Android devices functions to synchronize contact data between your device and your Google account, ensuring your contact information is always up-to-date across all your devices.</p>
                     <h4>Uses of GoogleContactsSyncAdapter</h4>
                     <ul>
@@ -278,13 +248,11 @@ nocard: true
                     <h4>How GoogleContactsSyncAdapter Works</h4>
                     <p>The app runs in the background, periodically checking for updates in your contacts and syncing them with your Google account.</p>
                 </div>
-            </div>
+            </article>
 
-            <div id="google-feedback" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google Feedback</h3>
-                </div>
-                <div class="card-body">
+            <article id="google-feedback" class="border pkg-card">
+                <h3 class="pkg-card-title">Google Feedback</h3>
+                <div class="prose">
                     <p>Google Feedback is an Android system component that allows users and developers to send feedback to Google about their experiences with Android devices, apps, and services.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -301,13 +269,11 @@ nocard: true
                         <li>Improving the overall quality and stability of Android.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
             
-            <div id="one-time-initializer" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">One Time Initializer</h3>
-                </div>
-                <div class="card-body">
+            <article id="one-time-initializer" class="border pkg-card">
+                <h3 class="pkg-card-title">One Time Initializer</h3>
+                <div class="prose">
                     <p>One Time Initializer is an Android system component responsible for executing one-time initialization processes on Android devices, primarily during the initial device setup or after a factory reset.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -325,13 +291,11 @@ nocard: true
                         <li>Automating many setup tasks to save time.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
             
-            <div id="partner-setup" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google partner setup</h3>
-                </div>
-                <div class="card-body">
+            <article id="partner-setup" class="border pkg-card">
+                <h3 class="pkg-card-title">Google partner setup</h3>
+                <div class="prose">
                     <p>Google partner setup is an Android system component that facilitates the integration of Google services and features with apps and devices from other manufacturers.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -348,13 +312,11 @@ nocard: true
                         <li>Enhancing the user experience with seamless integration.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="google-restore" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google Restore</h3>
-                </div>
-                <div class="card-body">
+            <article id="google-restore" class="border pkg-card">
+                <h3 class="pkg-card-title">Google Restore</h3>
+                <div class="prose">
                     <p>Google Restore refers to the Data Restore Tool on Android devices. This app helps users restore data from an old phone to a new phone, either through a wired connection or cloud backup.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -372,13 +334,11 @@ nocard: true
                         <li>Allows users to restore data after a factory reset.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="pixel-setup" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Google Pixel Setup Wizard</h3>
-                </div>
-                <div class="card-body">
+            <article id="pixel-setup" class="border pkg-card">
+                <h3 class="pkg-card-title">Google Pixel Setup Wizard</h3>
+                <div class="prose">
                     <p>The Google Pixel Setup Wizard is an essential application that guides users through the initial setup process when they first turn on their new Pixel phone or after performing a factory reset.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -399,13 +359,11 @@ nocard: true
                         <li>Helps users maximize their Pixel experience.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="setup-wizard" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Setup Wizard</h3>
-                </div>
-                <div class="card-body">
+            <article id="setup-wizard" class="border pkg-card">
+                <h3 class="pkg-card-title">Setup Wizard</h3>
+                <div class="prose">
                     <p>A Setup Wizard is a common tool found in various devices and applications, especially on new or freshly installed ones. Its primary function is to guide users through the initial setup and configuration process.</p>
                     <h4>Main Functions</h4>
                     <ul>
@@ -423,16 +381,14 @@ nocard: true
                         <li>Enhances user experience with a simple setup process.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
             
-            <h2 id="gapps" class="mt-5">Gapps</h2>
+            <h2 id="gapps">Gapps</h2>
             <hr>
 
-            <div id="flipendo" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Flipendo</h3>
-                </div>
-                <div class="card-body">
+            <article id="flipendo" class="border pkg-card">
+                <h3 class="pkg-card-title">Flipendo</h3>
+                <div class="prose">
                     <p>The Android Flipendo package is the package name for the Extreme Battery Saver app developed by Google. The main function of Extreme Battery Saver (Flipendo) is to significantly extend battery life by limiting background app functions and activities.</p>
                     <h4>Here are some of its specific uses and functions</h4>
                     <ul>
@@ -449,13 +405,11 @@ nocard: true
                         <li><strong>General power saving:</strong> To significantly extend battery life in daily use.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="arcore" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">ArCore</h3>
-                </div>
-                <div class="card-body">
+            <article id="arcore" class="border pkg-card">
+                <h3 class="pkg-card-title">ArCore</h3>
+                <div class="prose">
                     <p>ARCore is a platform developed by Google to build augmented reality (AR) applications. Simply put, ARCore enables Android devices to "understand" the world around them and place virtual objects in the real world through the camera.</p>
                     <h4>Main functions of ARCore</h4>
                     <ul>
@@ -473,13 +427,11 @@ nocard: true
                         <li><strong>Interior Design:</strong> Helps visualize furniture in a room.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
-            <div id="device-policy" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Device Policy</h3>
-                </div>
-                <div class="card-body">
+            <article id="device-policy" class="border pkg-card">
+                <h3 class="pkg-card-title">Device Policy</h3>
+                <div class="prose">
                     <p>Device Policy refers to a set of rules and settings applied to a device, such as a smartphone, tablet, or computer, to manage, secure, and control it.</p>
                     <h4>Main functions of Device Policy</h4>
                     <ul>
@@ -494,13 +446,11 @@ nocard: true
                         <li><strong>Personal Use:</strong> Can be used to enhance the security of personal devices.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
             
-            <div id="settings-intelligence" class="card mb-4">
-                <div class="card-header">
-                    <h3 class="h5 mb-0">Settings Intelligence Google</h3>
-                </div>
-                <div class="card-body">
+            <article id="settings-intelligence" class="border pkg-card">
+                <h3 class="pkg-card-title">Settings Intelligence Google</h3>
+                <div class="prose">
                     <p>SettingsIntelligenceGoogle is a component within the Android operating system developed by Google. It is responsible for providing intelligent and personalized features within the device's settings menu.</p>
                     <h4>Main functions of SettingsIntelligenceGoogle</h4>
                     <ul>
@@ -516,7 +466,7 @@ nocard: true
                         <li><strong>Settings search:</strong> Allows users to easily search for specific settings.</li>
                     </ul>
                 </div>
-            </div>
+            </article>
 
         </div>
     </div>

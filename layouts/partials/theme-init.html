@@ -1,0 +1,11 @@
+{{/* First thing inside <body>: apply the saved/system colour scheme before
+     paint (BeerCSS switches palettes with body.light / body.dark). */}}
+<script>
+(function () {
+  var t = 'auto';
+  try { t = localStorage.getItem('theme') || 'auto'; } catch (e) {}
+  var dark = t === 'dark' || (t === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  document.body.classList.add(dark ? 'dark' : 'light');
+  document.body.dataset.themePref = t;
+})();
+</script>

@@ -4,7 +4,7 @@
     <details class="variant"{{ if eq $i 0 }} open{{ end }}>
         <summary class="variant__head">
             <span class="variant__name">{{ $v.name }}</span>
-            <span class="variant__meta"><span class="variant__size">{{ $v.size }}</span><i class="variant__chevron bi bi-chevron-down"></i></span>
+            <span class="variant__meta"><span class="variant__size">{{ $v.size }}</span><i class="variant__chevron">expand_more</i></span>
         </summary>
         <div class="variant__body">
             <p class="variant__desc"><strong>Description:</strong> {{ $v.description }}</p>

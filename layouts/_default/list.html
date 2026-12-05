@@ -1,9 +1,14 @@
 {{ define "main" }}
-<div class="row justify-content-center">
-    <div class="col-lg-10 col-xl-9">
-        
-        {{ partial "list.html" . }}
-        
+<div class="readable">
+    <div class="page-head"><h1 class="title-xl">{{ .Title }}</h1></div>
+    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+    <div class="list-tiles">
+        {{ range .Pages }}
+        <a href="{{ .RelPermalink }}" class="list-tile">
+            <span class="list-tile-body"><span class="list-tile-title">{{ .LinkTitle }}</span></span>
+            <i>chevron_right</i>
+        </a>
+        {{ end }}
     </div>
 </div>
 {{ end }}

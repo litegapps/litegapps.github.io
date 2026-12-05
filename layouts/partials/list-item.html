@@ -2,15 +2,15 @@
 {{ $p := .page }}
 <a href="{{ $p.RelPermalink }}" class="list-tile">
     <span class="list-tile-body">
-        <span class="d-flex flex-wrap align-items-center gap-2 mb-1">
-            <span class="list-tile-title mb-0">{{ $p.Title }}</span>
-            {{ if .latest }}<span class="variant-size">Latest</span>{{ end }}
+        <span class="row small-space wrap" style="gap: 0.5rem;">
+            <span class="list-tile-title">{{ $p.Title }}</span>
+            {{ if .latest }}<span class="pill">Latest</span>{{ end }}
         </span>
         <span class="list-tile-meta">
-            <i class="bi bi-calendar3" aria-hidden="true"></i>
+            <i>calendar_today</i>
             <time datetime='{{ $p.Date.Format "2006-01-02" }}'>{{ $p.Date.Format "January 2, 2006" }}</time>
         </span>
         <span class="list-tile-desc">{{ $p.Summary | plainify | truncate 140 }}</span>
     </span>
-    <i class="bi bi-chevron-right list-tile-arrow" aria-hidden="true"></i>
+    <i>chevron_right</i>
 </a>

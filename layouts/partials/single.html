@@ -1,7 +1,11 @@
-<h1 class="display-5 fw-bold pb-3 mb-4" style="color: var(--md-sys-color-primary); border-bottom: 2px solid var(--md-sys-card-border);">
-    {{ .Title }}
-</h1>
-
-<div class="fs-6 lh-lg" style="opacity: 0.9;">
-    {{ .Content }}
+{{/* Standard article page: one bordered card with title + content. */}}
+<div class="readable">
+    <article class="border roomy">
+        <header class="article-head">
+            <h1>{{ .Title }}</h1>
+        </header>
+        <div class="prose">
+            {{ .Content }}
+        </div>
+    </article>
 </div>

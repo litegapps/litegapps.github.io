@@ -1,20 +1,17 @@
-{{ $Name := where site.RegularPages "Type" "changelog" }}
-{{ range (sort $Name) | first 1 }}
-<div class="container">
-  <div class="md3-card p-4 p-md-5 col-lg-10 mx-auto">
-    <div class="d-flex align-items-center gap-3 mb-3">
-      <div class="md3-icon-container mb-0" style="width: 48px; height: 48px;">
-        <i class="bi bi-stars"></i>
-      </div>
-      <div class="text-start">
-        <p class="mb-0 opacity-75 small text-uppercase" style="letter-spacing: 0.5px;">Latest Changelog</p>
-        <p class="mb-0 h5 fw-bold">Version v{{ .Params.version }}</p>
-      </div>
+{{/* Latest changelog card (home page). */}}
+{{ $entries := where site.RegularPages "Type" "changelog" }}
+{{ range (sort $entries) | first 1 }}
+<article class="border roomy" style="max-inline-size: 56rem; margin-inline: auto;">
+    <div class="latest-head">
+        <span class="icon-tile"><i>auto_awesome</i></span>
+        <div>
+            <p class="tiny-text muted upper" style="letter-spacing: 0.06em;">Latest changelog</p>
+            <p class="bold" style="font-size: 1.1rem;">Version v{{ .Params.version }}</p>
+        </div>
+        <a class="text-link" href="{{ .RelPermalink }}" style="margin-inline-start: auto;"><span>Details</span><i>arrow_forward</i></a>
     </div>
-    <hr class="md3-footer-divider">
-    <div class="changelog-content text-start">
-      {{ .Content }}
+    <div class="prose">
+        {{ .Content }}
     </div>
-  </div>
-</div>
+</article>
 {{ end }}

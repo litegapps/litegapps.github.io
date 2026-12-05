@@ -6,164 +6,134 @@ url: /download.html
 nocard: true
 ---
 
-<div class="col-lg-9 col-xl-8 mx-auto download-page">
+<p class="center-align muted" style="margin-block: -1rem 2rem;">Official download page of all LiteGapps products.</p>
 
-    <p class="text-center opacity-75 mt-2 mb-4 mb-md-5">Official download page of all LiteGapps products.</p>
+<div class="list-tiles" style="gap: 1rem;">
 
-    <section class="md3-card download-card mb-4">
-        <div class="card-body p-4 p-md-5">
-            <div class="dl-head">
-                <div class="md3-icon-container mb-0"><i class="bi bi-cloud-download"></i></div>
-                <div>
-                    <h2 class="h4 mb-1">LiteGapps &amp; Addons</h2>
-                    <p class="mb-0 small opacity-75">Choose a product, architecture and Android version.</p>
-                </div>
-            </div>
-            <div class="row g-3 mb-4">
-                <div class="col-md-4">
-                    <label for="type" class="form-label small fw-medium opacity-75">Product</label>
-                    <select id="type" class="form-select"></select>
-                </div>
-                <div class="col-md-4">
-                    <label for="platform" class="form-label small fw-medium opacity-75">Architecture</label>
-                    <select id="platform" class="form-select"></select>
-                </div>
-                <div class="col-md-4">
-                    <label for="android" class="form-label small fw-medium opacity-75">Android Version</label>
-                    <select id="android" class="form-select"></select>
-                </div>
-            </div>
-            <div class="d-grid">
-                <button type="button" id="download-button" class="btn btn-primary btn-lg"></button>
-            </div>
-            <p class="small text-center mt-3 mb-0 opacity-75">
-                Not sure about Lite, Core, Nano or Pixel?
-                <a href="/doc/litegapps_variant.html" class="text-decoration-none fw-semibold">Compare variants <i class="bi bi-arrow-right"></i></a>
-            </p>
-        </div>
-    </section>
-
-    <section class="md3-card download-card mb-4">
-        <div class="card-body p-4">
-            <div class="dl-head">
-                <div class="md3-icon-container mb-0"><i class="bi bi-box-seam"></i></div>
-                <div>
-                    <h2 class="h5 mb-1">LiteGappsX</h2>
-                    <p class="mb-0 small opacity-75">Alternative Google-free builds.</p>
-                </div>
-            </div>
-            <div class="dl-item">
-                <div class="dl-item-info">
-                    <a href="https://microg.org/" target="_blank" rel="noopener noreferrer" class="fw-semibold text-decoration-none">MicroG</a>
-                    <div class="small opacity-75">arm, arm64, x86_64, x86 · Android 7.0 – 17.0</div>
-                    <div class="small opacity-50">arm: 7.0 – 16.0 · x86: 7.0 – 11.0</div>
-                </div>
-                <a href="https://sourceforge.net/projects/litegapps/files/litegappsx/microg/" class="btn btn-tonal" aria-label="Download LiteGappsX MicroG"><i class="bi bi-download"></i> Download</a>
+    <article class="border roomy">
+        <div class="dl-head">
+            <span class="icon-tile"><i>cloud_download</i></span>
+            <div>
+                <h2>LiteGapps &amp; Addons</h2>
+                <p>Choose a product, architecture and Android version.</p>
             </div>
         </div>
-    </section>
-
-    <section class="md3-card download-card mb-4">
-        <div class="card-body p-4">
-            <div class="dl-head">
-                <div class="md3-icon-container mb-0"><i class="bi bi-eraser"></i></div>
-                <div>
-                    <h2 class="h5 mb-1">LiteGapps Remover</h2>
-                    <p class="mb-0 small opacity-75">arm64 only. Pick your Android version.</p>
-                </div>
+        <div class="dl-selects">
+            <div>
+                <label for="type">Product</label>
+                <div class="select-wrap"><select id="type"></select><i>arrow_drop_down</i></div>
             </div>
-            <div class="row g-2">
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/37/" aria-label="Download Remover for Android 17.0">
-                            <span><span class="dl-tile-title">Android 17.0</span><span class="dl-tile-sub">API 37 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/36/" aria-label="Download Remover for Android 16.0">
-                            <span><span class="dl-tile-title">Android 16.0</span><span class="dl-tile-sub">API 36 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/35/" aria-label="Download Remover for Android 15.0">
-                            <span><span class="dl-tile-title">Android 15.0</span><span class="dl-tile-sub">API 35 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/34/" aria-label="Download Remover for Android 14.0">
-                            <span><span class="dl-tile-title">Android 14.0</span><span class="dl-tile-sub">API 34 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/33/" aria-label="Download Remover for Android 13.0">
-                            <span><span class="dl-tile-title">Android 13.0</span><span class="dl-tile-sub">API 33 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/32/" aria-label="Download Remover for Android 12.1">
-                            <span><span class="dl-tile-title">Android 12.1</span><span class="dl-tile-sub">API 32 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/31/" aria-label="Download Remover for Android 12.0">
-                            <span><span class="dl-tile-title">Android 12.0</span><span class="dl-tile-sub">API 31 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/30/" aria-label="Download Remover for Android 11.0">
-                            <span><span class="dl-tile-title">Android 11.0</span><span class="dl-tile-sub">API 30 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                    <div class="col-6 col-sm-4 col-md-3">
-                        <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/29/" aria-label="Download Remover for Android 10.0">
-                            <span><span class="dl-tile-title">Android 10.0</span><span class="dl-tile-sub">API 29 · v1</span></span>
-                            <i class="bi bi-download" aria-hidden="true"></i>
-                        </a>
-                    </div>
+            <div>
+                <label for="platform">Architecture</label>
+                <div class="select-wrap"><select id="platform"></select><i>arrow_drop_down</i></div>
+            </div>
+            <div>
+                <label for="android">Android Version</label>
+                <div class="select-wrap"><select id="android"></select><i>arrow_drop_down</i></div>
             </div>
         </div>
-    </section>
+        <button type="button" id="download-button" class="large responsive"></button>
+        <p class="center-align small-text muted">
+            Not sure about Lite, Core, Nano or Pixel?
+            <a href="/doc/litegapps_variant.html">Compare variants</a>
+        </p>
+    </article>
 
-    <section class="md3-card download-card mb-4">
-        <div class="card-body p-4">
-            <div class="dl-head">
-                <div class="md3-icon-container mb-0"><i class="bi bi-tools"></i></div>
-                <div>
-                    <h2 class="h5 mb-1">Other Tools</h2>
-                    <p class="mb-0 small opacity-75">Configuration file and the Lico companion app.</p>
-                </div>
-            </div>
-            <div class="d-grid gap-2 d-sm-flex">
-                <a class="btn btn-primary flex-sm-fill" href="https://www.pling.com/p/2128704/"><i class="bi bi-file-earmark-text"></i> Download Config File</a>
-                <a class="btn btn-tonal flex-sm-fill" href="https://github.com/litegapps/litegapps-controller/releases/latest"><i class="bi bi-phone"></i> Download Lico</a>
+    <article class="border">
+        <div class="dl-head">
+            <span class="icon-tile"><i>inventory_2</i></span>
+            <div>
+                <h2>LiteGappsX</h2>
+                <p>Alternative Google-free builds.</p>
             </div>
         </div>
-    </section>
-
-    <section class="md3-card download-card mb-4">
-        <div class="card-body p-4">
-            <div class="dl-head">
-                <div class="md3-icon-container mb-0"><i class="bi bi-bar-chart"></i></div>
-                <div>
-                    <h2 class="h5 mb-1">Download Analytics</h2>
-                    <p class="mb-0 small opacity-75">Live statistics from SourceForge.</p>
-                </div>
+        <div class="dl-item">
+            <div>
+                <a href="https://microg.org/" target="_blank" rel="noopener noreferrer" class="bold primary-text">MicroG</a>
+                <p>arm, arm64, x86_64, x86 · Android 7.0 – 17.0</p>
+                <p class="tiny-text">arm: 7.0 – 16.0 · x86: 7.0 – 11.0</p>
             </div>
-            <div class="d-flex flex-wrap justify-content-center gap-2">
-                <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer" class="transition-hover"><img class="rounded img-fluid" alt="Total LiteGapps Downloads" src="https://img.shields.io/sourceforge/dt/litegapps.svg?style=for-the-badge&logo=sourceforge&color=0b57d0"></a>
-                <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer" class="transition-hover"><img class="rounded img-fluid" alt="Monthly LiteGapps Downloads" src="https://img.shields.io/sourceforge/dm/litegapps.svg?style=for-the-badge&logo=sourceforge&color=004a77"></a>
-                <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer" class="transition-hover"><img class="rounded img-fluid" alt="Weekly LiteGapps Downloads" src="https://img.shields.io/sourceforge/dw/litegapps.svg?style=for-the-badge&logo=sourceforge&color=334b4e"></a>
-                <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer" class="transition-hover"><img class="rounded img-fluid" alt="Daily LiteGapps Downloads" src="https://img.shields.io/sourceforge/dd/litegapps.svg?style=for-the-badge&logo=sourceforge&color=74777f"></a>
+            <a href="https://sourceforge.net/projects/litegapps/files/litegappsx/microg/" class="button secondary-container" aria-label="Download LiteGappsX MicroG"><i>download</i><span>Download</span></a>
+        </div>
+    </article>
+
+    <article class="border">
+        <div class="dl-head">
+            <span class="icon-tile"><i>ink_eraser</i></span>
+            <div>
+                <h2>LiteGapps Remover</h2>
+                <p>arm64 only. Pick your Android version.</p>
             </div>
         </div>
-    </section>
+        <div class="dl-tiles">
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/37/" aria-label="Download Remover for Android 17.0">
+                <span><b>Android 17.0</b><small>API 37 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/36/" aria-label="Download Remover for Android 16.0">
+                <span><b>Android 16.0</b><small>API 36 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/35/" aria-label="Download Remover for Android 15.0">
+                <span><b>Android 15.0</b><small>API 35 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/34/" aria-label="Download Remover for Android 14.0">
+                <span><b>Android 14.0</b><small>API 34 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/33/" aria-label="Download Remover for Android 13.0">
+                <span><b>Android 13.0</b><small>API 33 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/32/" aria-label="Download Remover for Android 12.1">
+                <span><b>Android 12.1</b><small>API 32 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/31/" aria-label="Download Remover for Android 12.0">
+                <span><b>Android 12.0</b><small>API 31 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/30/" aria-label="Download Remover for Android 11.0">
+                <span><b>Android 11.0</b><small>API 30 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+            <a class="dl-tile" href="https://sourceforge.net/projects/litegapps/files/litegapps_remover/arm64/29/" aria-label="Download Remover for Android 10.0">
+                <span><b>Android 10.0</b><small>API 29 · v1</small></span>
+                <i aria-hidden="true">download</i>
+            </a>
+        </div>
+    </article>
+
+    <article class="border">
+        <div class="dl-head">
+            <span class="icon-tile"><i>build</i></span>
+            <div>
+                <h2>Other Tools</h2>
+                <p>Configuration file and the Lico companion app.</p>
+            </div>
+        </div>
+        <div class="row stack-s">
+            <a class="button max" href="https://www.pling.com/p/2128704/"><i>description</i><span>Download Config File</span></a>
+            <a class="button max secondary-container" href="https://github.com/litegapps/litegapps-controller/releases/latest"><i>smartphone</i><span>Download Lico</span></a>
+        </div>
+    </article>
+
+    <article class="border">
+        <div class="dl-head">
+            <span class="icon-tile"><i>bar_chart</i></span>
+            <div>
+                <h2>Download Analytics</h2>
+                <p>Live statistics from SourceForge.</p>
+            </div>
+        </div>
+        <div class="badges">
+            <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer"><img alt="Total LiteGapps Downloads" src="https://img.shields.io/sourceforge/dt/litegapps.svg?style=for-the-badge&logo=sourceforge&color=0b57d0"></a>
+            <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer"><img alt="Monthly LiteGapps Downloads" src="https://img.shields.io/sourceforge/dm/litegapps.svg?style=for-the-badge&logo=sourceforge&color=004a77"></a>
+            <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer"><img alt="Weekly LiteGapps Downloads" src="https://img.shields.io/sourceforge/dw/litegapps.svg?style=for-the-badge&logo=sourceforge&color=334b4e"></a>
+            <a href="https://sourceforge.net/projects/litegapps/files/latest/download" target="_blank" rel="noopener noreferrer"><img alt="Daily LiteGapps Downloads" src="https://img.shields.io/sourceforge/dd/litegapps.svg?style=for-the-badge&logo=sourceforge&color=74777f"></a>
+        </div>
+    </article>
 
 </div>
 
@@ -217,7 +187,7 @@ nocard: true
         function updateDownloadButtonText() {
             if (!downloadButton) return;
             const selectedType = labelFor(typeSelect ? typeSelect.value : null);
-            downloadButton.innerHTML = `<i class="bi bi-download"></i> Download ${selectedType}`;
+            downloadButton.innerHTML = `<i>download</i><span>Download ${selectedType}</span>`;
         }
 
         populateSelect(typeSelect, typeOptions, "litegapps");

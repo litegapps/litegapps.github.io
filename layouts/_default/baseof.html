@@ -12,17 +12,14 @@
     {{ partial "adspop.html" . }}
 </head>
 <body>
+    {{ partial "theme-init.html" . }}
     {{ partial "navbar.html" . }}
-    
-    <main class="py-4 py-md-5 mt-2 mt-md-4">
-        <div class="container">
-            {{/* Bagian ini akan diganti secara otomatis oleh isi file single.html atau list.html */}}
-            {{ block "main" . }}
-            {{ end }}
-        </div>
+
+    <main class="responsive">
+        {{ block "main" . }}{{ end }}
     </main>
 
-    {{ partial "js.html" . }} 
-    {{ partial "footer.html" }}
+    {{ partial "footer.html" . }}
+    {{ partial "js.html" . }}
 </body>
 </html>
