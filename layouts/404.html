@@ -1,12 +1,16 @@
 {{ define "main" }}
-<div class="readable center-align" style="padding-block: 3rem;">
-    <span class="icon-tile large"><i>public_off</i></span>
-    <h1 class="display primary-text">404</h1>
-    <h2>Page not found</h2>
-    <p class="lead muted">The page you are looking for might have been removed, renamed, or is temporarily unavailable.</p>
-    <nav class="center-align wrap top-margin">
-        <a class="button" href="/"><i>home</i><span>Back to Home</span></a>
-        <a class="button secondary-container" href="/download.html"><i>download</i><span>Download</span></a>
-    </nav>
+<div class="container py-5 my-5 text-center">
+    <div class="col-lg-7 mx-auto">
+        <div class="md3-icon-container mx-auto mb-4" style="width: 88px; height: 88px;">
+            <i class="bi bi-globe2" style="font-size: 3rem;"></i>
+        </div>
+        <h1 class="display-1 fw-bolder" style="color: var(--md-sys-color-primary);">404</h1>
+        <h2 class="mb-3">Page not found</h2>
+        <p class="lead opacity-75 mb-4">The page you are looking for might have been removed, renamed, or is temporarily unavailable.</p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+            <a class="btn btn-primary" href="/"><i class="bi bi-house"></i> Back to Home</a>
+            <a class="btn btn-tonal" href="/download.html"><i class="bi bi-download"></i> Download</a>
+        </div>
+    </div>
 </div>
 {{ end }}

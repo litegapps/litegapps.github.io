@@ -12,14 +12,18 @@
     {{ partial "ads/head.html" . }}
 </head>
 <body>
-    {{ partial "theme-init.html" . }}
     {{ partial "navbar.html" . }}
 
-    <main class="responsive">
-        {{ block "changelog" . }}{{ end }}
+    <main class="py-4 py-md-5 mt-2 mt-md-4">
+        <div class="container">
+            {{/* Blok "changelog" akan dimasukkan di sini */}}
+            {{ block "changelog" . }}
+            {{ end }}
+        </div>
     </main>
 
     {{ partial "footer.html" . }}
+
     {{ partial "js.html" . }}
 </body>
 </html>

@@ -7,13 +7,78 @@ adstera: true
 monetag: true
 url: /doc/litegapps_variant.html
 nocard: true
-Excerpt: "Compare all LiteGapps variants, from Pixel down to SuperLite, with their sizes and included apps."
 ---
 
+<style>
+    /* Self-contained variant accordion — native <details>, no JS, no shared base */
+    .variants-intro { text-align: center; max-width: 720px; margin: 0.5rem auto 2.5rem; }
+    .variants-intro .icon {
+        width: 72px; height: 72px; margin: 0 auto 1rem;
+        display: grid; place-items: center; border-radius: 20px;
+        background: var(--md-sys-color-primary-container);
+        color: var(--md-sys-color-on-primary-container);
+    }
+    .variants-intro .icon .bi { font-size: 2.1rem; }
+
+    .variants { display: flex; flex-direction: column; gap: 1rem; }
+
+    details.variant {
+        background: var(--md-sys-color-surface-container-low);
+        border: 1px solid var(--md-sys-color-outline-variant);
+        border-radius: 20px;
+        overflow: hidden;
+        transition: background-color .25s ease, box-shadow .25s ease;
+    }
+    details.variant[open] {
+        background: var(--md-sys-color-surface-container);
+    }
+
+    .variant__head {
+        list-style: none;
+        cursor: pointer;
+        display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+        padding: 1.15rem 1.4rem;
+        user-select: none;
+    }
+    .variant__head::-webkit-details-marker { display: none; }
+    .variant__name { font-size: 1.15rem; font-weight: 700; }
+    details.variant[open] .variant__name { color: var(--md-sys-color-primary); }
+    .variant__meta { display: flex; align-items: center; gap: .8rem; }
+    .variant__size {
+        background: var(--md-sys-color-secondary-container);
+        color: var(--md-sys-color-on-secondary-container);
+        padding: .3rem .9rem; border-radius: 999px;
+        font-size: .8rem; font-weight: 600; white-space: nowrap;
+    }
+    .variant__chevron { color: var(--md-sys-color-on-surface-variant); transition: transform .25s ease; }
+    details.variant[open] .variant__chevron { transform: rotate(180deg); color: var(--md-sys-color-primary); }
+
+    .variant__body { padding: 0 1.4rem 1.4rem; }
+    .variant__desc {
+        background: var(--md-sys-color-surface);
+        border-left: 4px solid var(--md-sys-color-primary);
+        border-radius: 12px;
+        padding: .9rem 1.1rem; margin: 0 0 1.4rem;
+        color: var(--md-sys-color-on-surface); font-size: .95rem; line-height: 1.5;
+    }
+    .var-cols { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    @media (min-width: 768px) { .var-cols { grid-template-columns: 1fr 1fr; } }
+    .var-cat { font-size: .95rem; font-weight: 700; color: var(--md-sys-color-primary); margin: 0 0 .8rem; }
+    .var-apps {
+        list-style: none; padding: 0; margin: 0 0 .5rem;
+        display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .4rem .9rem;
+    }
+    .var-apps + .var-cat { margin-top: 1.2rem; }
+    .var-apps li { position: relative; padding-left: 1.1rem; font-size: .9rem; opacity: .85; line-height: 1.4; }
+    .var-apps li::before {
+        content: ""; position: absolute; left: 0; top: .55rem;
+        width: 6px; height: 6px; border-radius: 50%; background: var(--md-sys-color-primary);
+    }
+</style>
 
 <div class="variants-intro">
-    <span class="icon-tile large"><i>apps</i></span>
-    <p class="muted">We provide <strong>{{< variants-count >}} variants</strong> to suit user needs. Please choose a variant carefully according to your specific requirements and device specifications.</p>
+    <div class="icon"><i class="bi bi-grid-3x3-gap-fill"></i></div>
+    <p class="fs-6 opacity-75 mb-0">We provide <strong>{{< variants-count >}} variants</strong> to suit user needs. Please choose a variant carefully according to your specific requirements and device specifications.</p>
 </div>
 
 {{< variants >}}

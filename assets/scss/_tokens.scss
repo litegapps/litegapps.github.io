@@ -1,105 +1,189 @@
 /* =====================================================================
-   LITEGAPPS · THEME TOKENS for BeerCSS (Material 3)
-   BeerCSS reads its colours from these variables. Light values live on
-   :root / body.light, dark values on body.dark (BeerCSS's dark switch).
-   Loaded after beer.min.css, so these override BeerCSS's default purple.
+   LITEGAPPS · MATERIAL 3 DESIGN TOKENS  (+ Bootstrap variable mapping)
+   A Material You (M3 Expressive) scheme on an indigo source colour.
+   Light tokens live in :root; dark tokens override on [data-bs-theme].
+   The `--bs-*` block remaps stock Bootstrap components onto the M3 palette
+   so buttons/forms/links/surfaces render in the indigo/rounded M3 style.
    ===================================================================== */
 
 :root,
-body.light {
-  --primary: #4355db;
-  --on-primary: #ffffff;
-  --primary-container: #dde1ff;
-  --on-primary-container: #00104d;
-  --secondary: #5a5d72;
-  --on-secondary: #ffffff;
-  --secondary-container: #dfe1f9;
-  --on-secondary-container: #171b2c;
-  --tertiary: #76546e;
-  --on-tertiary: #ffffff;
-  --tertiary-container: #ffd7f2;
-  --on-tertiary-container: #2d1228;
-  --error: #ba1a1a;
-  --on-error: #ffffff;
-  --error-container: #ffdad6;
-  --on-error-container: #410002;
-  --success: #146c2e;
-  --success-container: #a6f2b0;
-  --on-success-container: #002108;
-  --background: #fbf8ff;
-  --on-background: #1b1b21;
-  --surface: #fbf8ff;
-  --on-surface: #1b1b21;
-  --surface-variant: #e3e1ec;
-  --on-surface-variant: #45464f;
-  --outline: #767680;
-  --outline-variant: #c7c5d0;
-  --shadow: #000000;
-  --scrim: #000000;
-  --inverse-surface: #303036;
-  --inverse-on-surface: #f2eff7;
-  --inverse-primary: #bcc2ff;
-  --surface-dim: #dbd9e0;
-  --surface-bright: #fbf8ff;
-  --surface-container-lowest: #ffffff;
-  --surface-container-low: #f5f2fb;
-  --surface-container: #efedf5;
-  --surface-container-high: #e9e7ef;
-  --surface-container-highest: #e4e1e9;
-  --soft-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+[data-bs-theme="light"] {
+  /* Primary — vivid indigo */
+  --md-sys-color-primary: #4355db;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #dde1ff;
+  --md-sys-color-on-primary-container: #00104d;
+
+  /* Secondary */
+  --md-sys-color-secondary: #5a5d72;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #dfe1f9;
+  --md-sys-color-on-secondary-container: #171b2c;
+
+  /* Tertiary — warm magenta accent */
+  --md-sys-color-tertiary: #76546e;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ffd7f2;
+  --md-sys-color-on-tertiary-container: #2d1228;
+
+  /* Error */
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  /* Success (custom role) */
+  --md-sys-color-success: #146c2e;
+  --md-sys-color-on-success: #ffffff;
+  --md-sys-color-success-container: #a6f2b0;
+  --md-sys-color-on-success-container: #002108;
+
+  /* Surfaces — warm neutral with a faint violet tint */
+  --md-sys-color-surface: #fbf8ff;
+  --md-sys-color-on-surface: #1b1b21;
+  --md-sys-color-surface-variant: #e3e1ec;
+  --md-sys-color-on-surface-variant: #45464f;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f5f2fb;
+  --md-sys-color-surface-container: #efedf5;
+  --md-sys-color-surface-container-high: #e9e7ef;
+  --md-sys-color-surface-container-highest: #e4e1e9;
+
+  /* Outline & misc */
+  --md-sys-color-outline: #767680;
+  --md-sys-color-outline-variant: #c7c5d0;
+  --md-sys-color-inverse-surface: #303036;
+  --md-sys-color-inverse-on-surface: #f2eff7;
+  --md-sys-color-inverse-primary: #bcc2ff;
+  --md-sys-color-scrim: rgba(0, 0, 0, 0.4);
+  --md-sys-card-border: rgba(0, 0, 0, 0.06);
+
+  /* Shape scale (M3 Expressive — a touch rounder) */
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 16px;
+  --md-sys-shape-corner-large: 20px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 999px;
+
+  /* Elevation (M3 tonal + key shadows) */
+  --md-sys-elevation-1: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --md-sys-elevation-2: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --md-sys-elevation-3: 0 8px 24px rgba(0, 0, 0, 0.10);
+  --md-sys-elevation-4: 0 12px 32px rgba(0, 0, 0, 0.12);
+
+  /* Motion */
+  --md-sys-motion-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* --- Bootstrap variable mapping (M3 light) --- */
+  --bs-primary: #4355db;
+  --bs-primary-rgb: 67, 85, 219;
+  --bs-secondary: #5a5d72;
+  --bs-secondary-rgb: 90, 93, 114;
+  --bs-body-bg: #fbf8ff;
+  --bs-body-bg-rgb: 251, 248, 255;
+  --bs-body-color: #1b1b21;
+  --bs-body-color-rgb: 27, 27, 33;
+  --bs-emphasis-color: #1b1b21;
+  --bs-secondary-color: rgba(27, 27, 33, 0.72);
+  --bs-secondary-bg: #efedf5;
+  --bs-tertiary-color: rgba(27, 27, 33, 0.5);
+  --bs-tertiary-bg: #f5f2fb;
+  --bs-border-color: #c7c5d0;
+  --bs-link-color: #4355db;
+  --bs-link-color-rgb: 67, 85, 219;
+  --bs-link-hover-color: #2d3f8f;
+  --bs-link-hover-color-rgb: 45, 63, 143;
+  --bs-heading-color: #1b1b21;
+  --bs-code-color: #4355db;
+  --bs-border-radius: 0.75rem;
+  --bs-border-radius-sm: 0.5rem;
+  --bs-border-radius-lg: 1.25rem;
+  --bs-border-radius-xl: 1.75rem;
+  --bs-border-radius-2xl: 2rem;
+  --bs-border-radius-pill: 999px;
+
   color-scheme: light;
 }
 
-body.dark {
-  --primary: #bcc2ff;
-  --on-primary: #14257a;
-  --primary-container: #2d3f8f;
-  --on-primary-container: #dde1ff;
-  --secondary: #c3c5dd;
-  --on-secondary: #2c2f42;
-  --secondary-container: #424659;
-  --on-secondary-container: #dfe1f9;
-  --tertiary: #e5bad8;
-  --on-tertiary: #44273e;
-  --tertiary-container: #5d3f55;
-  --on-tertiary-container: #ffd7f2;
-  --error: #ffb4ab;
-  --on-error: #690005;
-  --error-container: #93000a;
-  --on-error-container: #ffdad6;
-  --success: #8bd89a;
-  --success-container: #00531f;
-  --on-success-container: #a6f2b0;
-  --background: #131318;
-  --on-background: #e4e1e9;
-  --surface: #131318;
-  --on-surface: #e4e1e9;
-  --surface-variant: #45464f;
-  --on-surface-variant: #c7c5d0;
-  --outline: #90909a;
-  --outline-variant: #45464f;
-  --shadow: #000000;
-  --scrim: #000000;
-  --inverse-surface: #e4e1e9;
-  --inverse-on-surface: #303036;
-  --inverse-primary: #4355db;
-  --surface-dim: #131318;
-  --surface-bright: #39383f;
-  --surface-container-lowest: #0e0e13;
-  --surface-container-low: #1b1b21;
-  --surface-container: #1f1f25;
-  --surface-container-high: #2a2930;
-  --surface-container-highest: #34333b;
-  --soft-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
-  color-scheme: dark;
-}
+[data-bs-theme="dark"] {
+  /* Primary */
+  --md-sys-color-primary: #bcc2ff;
+  --md-sys-color-on-primary: #14257a;
+  --md-sys-color-primary-container: #2d3f8f;
+  --md-sys-color-on-primary-container: #dde1ff;
 
-:root {
-  --font: "Inter", Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Sora", "Inter", system-ui, sans-serif;
-  --radius-s: 0.5rem;
-  --radius-m: 0.75rem;
-  --radius-l: 1rem;
-  --radius-xl: 1.75rem;
-  --radius-full: 999px;
+  /* Secondary */
+  --md-sys-color-secondary: #c3c5dd;
+  --md-sys-color-on-secondary: #2c2f42;
+  --md-sys-color-secondary-container: #424659;
+  --md-sys-color-on-secondary-container: #dfe1f9;
+
+  /* Tertiary */
+  --md-sys-color-tertiary: #e5bad8;
+  --md-sys-color-on-tertiary: #44273e;
+  --md-sys-color-tertiary-container: #5d3f55;
+  --md-sys-color-on-tertiary-container: #ffd7f2;
+
+  /* Error */
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  /* Success */
+  --md-sys-color-success: #8bd89a;
+  --md-sys-color-on-success: #003914;
+  --md-sys-color-success-container: #00531f;
+  --md-sys-color-on-success-container: #a6f2b0;
+
+  /* Surfaces */
+  --md-sys-color-surface: #131318;
+  --md-sys-color-on-surface: #e4e1e9;
+  --md-sys-color-surface-variant: #45464f;
+  --md-sys-color-on-surface-variant: #c7c5d0;
+  --md-sys-color-surface-container-lowest: #0e0e13;
+  --md-sys-color-surface-container-low: #1b1b21;
+  --md-sys-color-surface-container: #1f1f25;
+  --md-sys-color-surface-container-high: #2a2930;
+  --md-sys-color-surface-container-highest: #34333b;
+
+  /* Outline & misc */
+  --md-sys-color-outline: #90909a;
+  --md-sys-color-outline-variant: #45464f;
+  --md-sys-color-inverse-surface: #e4e1e9;
+  --md-sys-color-inverse-on-surface: #303036;
+  --md-sys-color-inverse-primary: #4355db;
+  --md-sys-color-scrim: rgba(0, 0, 0, 0.6);
+  --md-sys-card-border: rgba(255, 255, 255, 0.08);
+
+  /* Stronger shadows on dark surfaces */
+  --md-sys-elevation-1: 0 2px 8px rgba(0, 0, 0, 0.30);
+  --md-sys-elevation-2: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --md-sys-elevation-3: 0 8px 24px rgba(0, 0, 0, 0.40);
+  --md-sys-elevation-4: 0 12px 32px rgba(0, 0, 0, 0.45);
+
+  /* --- Bootstrap variable mapping (M3 dark) --- */
+  --bs-primary: #bcc2ff;
+  --bs-primary-rgb: 188, 194, 255;
+  --bs-secondary: #c3c5dd;
+  --bs-secondary-rgb: 195, 197, 221;
+  --bs-body-bg: #131318;
+  --bs-body-bg-rgb: 19, 19, 24;
+  --bs-body-color: #e4e1e9;
+  --bs-body-color-rgb: 228, 225, 233;
+  --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: rgba(228, 225, 233, 0.75);
+  --bs-secondary-bg: #1f1f25;
+  --bs-tertiary-color: rgba(228, 225, 233, 0.5);
+  --bs-tertiary-bg: #1b1b21;
+  --bs-border-color: #45464f;
+  --bs-link-color: #bcc2ff;
+  --bs-link-color-rgb: 188, 194, 255;
+  --bs-link-hover-color: #dde1ff;
+  --bs-link-hover-color-rgb: 221, 225, 255;
+  --bs-heading-color: #e4e1e9;
+  --bs-code-color: #bcc2ff;
+
+  color-scheme: dark;
 }

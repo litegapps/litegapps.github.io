@@ -1,139 +1,155 @@
 /* =====================================================================
-   BASE · typography and page layout on top of BeerCSS
+   BASE · reset, typography, icons, scrollbars
    ===================================================================== */
 
-html { scroll-behavior: smooth; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
 
 body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 1rem;
   line-height: 1.6;
-  letter-spacing: 0.01rem;
+  min-height: 100vh;
+  padding-top: 5.75rem;
+  background-color: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  letter-spacing: 0.15px;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.35s var(--md-sys-motion-standard),
+    color 0.35s var(--md-sys-motion-standard);
 }
 
-/* Headings: BeerCSS defaults are very large display sizes; use the
-   LiteGapps type scale (Sora, bold). */
-h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6 {
-  font-family: var(--font-display);
+img,
+svg {
+  vertical-align: middle;
+}
+
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Headings — Material expressive display type */
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-family: "Sora", "Inter", system-ui, sans-serif;
   font-weight: 700;
   line-height: 1.2;
-  letter-spacing: -0.01em;
-  color: inherit;
+  letter-spacing: -0.25px;
+  color: var(--md-sys-color-on-surface);
 }
-h1, .h1 { font-size: 2.25rem; }
-h2, .h2 { font-size: 1.75rem; }
-h3, .h3 { font-size: 1.35rem; }
-h4, .h4 { font-size: 1.15rem; }
-h5, .h5 { font-size: 1.05rem; }
-h6, .h6 { font-size: 1rem; }
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.9rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.25rem; }
+h5 { font-size: 1.1rem; }
+h6 { font-size: 1rem; }
 
-.display { font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 800; letter-spacing: -0.03em; }
-.title-xl { font-size: clamp(2rem, 4.5vw, 2.75rem); }
-.title-l { font-size: clamp(1.6rem, 3.5vw, 2.1rem); }
-.lead { font-size: 1.15rem; line-height: 1.6; }
-.muted { color: var(--on-surface-variant); }
-.primary-text { color: var(--primary); }
-.small-text { font-size: 0.875rem; }
-.tiny-text { font-size: 0.78rem; }
+h1, h2 { text-align: center; }
 
-/* Inline links read as text links, not BeerCSS's inline-flex controls. */
-:where(p, td, .prose, :not(menu) > li) a:not(.button, .chip) {
-  display: inline;
-  color: var(--primary);
-  text-decoration: underline;
-  text-underline-offset: 2px;
+/* Heading classes — size/weight without layout side-effects */
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "Sora", "Inter", system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.25px;
 }
-.text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  color: var(--primary);
-  font-weight: 600;
+.h1 { font-size: 2.25rem; }
+.h2 { font-size: 1.9rem; }
+.h3 { font-size: 1.5rem; }
+.h4 { font-size: 1.25rem; }
+.h5 { font-size: 1.1rem; }
+.h6 { font-size: 1rem; }
+
+p { margin-top: 0; margin-bottom: 1rem; }
+
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: "Sora", "Inter", system-ui, sans-serif;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+  color: var(--md-sys-color-on-surface);
 }
-.text-link:hover { text-decoration: underline; }
+.display-1 { font-size: clamp(3rem, 8vw, 5rem); }
+.display-2 { font-size: clamp(2.6rem, 7vw, 4.2rem); }
+.display-3 { font-size: clamp(2.4rem, 6vw, 3.6rem); }
+.display-4 { font-size: clamp(2.1rem, 5vw, 3rem); }
+.display-5 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); }
+.display-6 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
 
-code {
-  font-family: "Roboto Mono", "Fira Code", ui-monospace, monospace;
-  font-size: 0.9em;
-  padding: 0.1rem 0.35rem;
-  border-radius: 0.35rem;
-  background-color: var(--surface-container-high);
-  color: var(--primary);
+.lead {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--md-sys-color-on-surface-variant);
 }
-pre {
-  background-color: #17181c;
-  color: #e6e6e6;
-  padding: 1rem 1.25rem;
-  border-radius: var(--radius-m);
-  overflow-x: auto;
-  white-space: pre-wrap;
-  word-break: break-word;
+.small { font-size: 0.85em; }
+
+strong, b { font-weight: 700; }
+
+a {
+  color: var(--md-sys-color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
-pre code { background: none; color: inherit; padding: 0; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a.btn:hover,
+a.no-underline:hover { text-decoration: none; }
 
-img { max-inline-size: 100%; block-size: auto; }
+ul, ol { margin-top: 0; margin-bottom: 1rem; }
 
-/* ---------------------------------------------------------------------
-   PAGE LAYOUT
-   body > header (navbar) / main / footer use BeerCSS's main layout.
-   --------------------------------------------------------------------- */
-main {
-  --_padding: 1rem;
-  padding-block: 1.5rem 3rem;
-}
-@media (min-width: 601px) {
-  main { --_padding: 1.5rem; padding-block: 2rem 4rem; }
-}
-
-/* Reading-width column used by docs, changelog and download pages. */
-.readable { max-inline-size: 58rem; margin-inline: auto; }
-
-/* Section spacing on the home page. */
-.section { padding-block: 3rem; }
-@media (min-width: 601px) { .section { padding-block: 4rem; } }
-.section-head { text-align: center; margin-block-end: 2rem; }
-.section-head > p { margin-block-start: 0.5rem; }
-
-/* Header of index / plain pages: icon + title + intro, centred. */
-.page-head { text-align: center; margin-block-end: 2rem; }
-.page-head h1 { color: var(--primary); margin-block-start: 0.75rem; }
-.page-head p { color: var(--on-surface-variant); margin-block-start: 0.5rem; }
-
-/* Square tonal icon tile (feature icons). */
-.icon-tile {
-  display: inline-grid;
-  place-items: center;
-  inline-size: 3rem;
-  block-size: 3rem;
-  flex-shrink: 0;
-  border-radius: var(--radius-m);
-  background-color: var(--primary-container);
-  color: var(--on-primary-container);
-}
-.icon-tile.large { inline-size: 4rem; block-size: 4rem; border-radius: var(--radius-l); }
-.icon-tile.large > i { font-size: 2rem; }
-.icon-tile.danger { background-color: var(--error-container); color: var(--on-error-container); }
-.icon-tile.accent { background-color: var(--tertiary-container); color: var(--on-tertiary-container); }
-
-/* Small pill label (sizes, "Latest", ...). */
-.pill {
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0;
-  white-space: nowrap;
-  font-size: 0.72rem;
-  font-weight: 600;
-  line-height: 1;
-  padding: 0.3rem 0.6rem;
-  border-radius: var(--radius-full);
-  background-color: var(--secondary-container);
-  color: var(--on-secondary-container);
+hr {
+  border: 0;
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  opacity: 0.6;
+  margin: 1rem 0;
 }
 
-.visually-hidden {
+time { color: inherit; }
+
+::selection {
+  background-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--md-sys-color-outline-variant);
+  border-radius: 100px;
+  border: 3px solid var(--md-sys-color-surface);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--md-sys-color-outline); }
+
+/* Bootstrap Icons render inline with the text; nudge alignment */
+.bi { vertical-align: -0.125em; line-height: 1; }
+
+/* Brand/social logos — inline SVG (self-contained, no icon font) */
+.social-svg { display: inline-block; vertical-align: -0.125em; fill: currentColor; }
+
+/* Screen-reader-only helper */
+.visually-hidden,
+.sr-only {
   position: absolute !important;
-  inline-size: 1px; block-size: 1px;
-  overflow: hidden; clip: rect(0 0 0 0);
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
   white-space: nowrap;
+  border: 0;
 }
